@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>攻很强大很逆天_强力阵容搭配攻略_强势打法解析</title>
+<meta name="description" content="攻很强大很逆天专题站，解析强力输出角色的阵容搭配、装备思路与实战打法，提供强度梯队、连招教学与养成路线。">
+<meta name="keywords" content="攻很强大很逆天,强力输出,阵容搭配,战力梯队,打法解析">
+<meta name="author" content="攻很强大很逆天">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="攻很强大很逆天_强力阵容搭配攻略_强势打法解析">
+<meta property="og:description" content="深度解析强力输出角色的阵容搭配、装备思路与实战打法。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5fe0;
+  --brand-2:#5b82f5;
+  --brand-soft:#eaf0ff;
+  --accent:#e64b3c;
+  --ink:#17203a;
+  --muted:#5a6580;
+  --line:#dfe4f2;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+/* header */
+.topbar{background:#fff;position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(23,32,58,.04)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{display:inline-block;background:var(--brand);color:#fff;border-radius:8px;padding:.05em .4em;margin-right:.35em}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{padding:.4em .75em;border-radius:10px;color:var(--muted);font-size:.95rem;font-weight:600;transition:.2s}
+.nav-links a:hover,.nav-links a.active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.burger{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45em .6em;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.2s}
+/* hero */
+.hero{background:linear-gradient(135deg,#22336e 0%,#2f5fe0 55%,#5b82f5 100%);color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(3rem,6vw,4.5rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8vw;top:-8vw;width:36vw;height:36vw;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);margin-bottom:.5em}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe4ff;max-width:44ch}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:.3em .8em;border-radius:999px;font-size:.85rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{display:inline-block;padding:.75em 1.5em;border-radius:12px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#dbe4ff;padding-top:.6rem}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.4em}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{color:var(--muted)}
+/* grids */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(47,95,224,.16);border-color:#c7d5fb}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:.6em}
+.tag{display:inline-block;background:var(--brand-soft);color:var(--brand);border-radius:8px;padding:.15em .6em;font-size:.78rem;font-weight:700;margin:0 .35em .35em 0}
+.rank-num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.6em;font-size:.9rem}
+.rank-num.top{background:var(--accent)}
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem}
+.search-box input{flex:1;padding:.7em 1em;border:1px solid var(--line);border-radius:12px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,95,224,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1em;font-size:.86rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1.2rem;color:var(--muted);text-align:center}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--muted)}
+/* article list */
+.post{display:grid;grid-template-columns:190px 1fr;gap:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);margin-bottom:1.1rem;transition:.25s}
+.post:hover{border-color:#c7d5fb;transform:translateX(4px)}
+.post img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.post h3{margin-bottom:.35em;font-size:1.08rem}
+.post .meta{font-size:.82rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.5em}
+.post p{font-size:.94rem;color:var(--muted);margin-bottom:.7em}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.act{background:#f2f5fe;border:1px solid var(--line);border-radius:10px;padding:.35em .85em;font-size:.83rem;font-weight:600;color:var(--muted);cursor:pointer;transition:.2s}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#ffe9e6;border-color:#ffb9b1;color:var(--accent)}
+.act.saved{background:#e6f7ee;border-color:#9fdcbd;color:#12855a}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-weight:700;font-size:1rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:.2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:0}
+/* quote */
+.quote-band{background:linear-gradient(135deg,#17203a,#2f5fe0);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center}
+.quote-band h2{margin-bottom:.4em}
+.quote-band p{color:#dbe4ff;margin:0}
+/* footer */
+footer{background:#141c33;color:#aeb8d4;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.5em;font-size:.9rem}
+footer a{color:#aeb8d4}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #2a3557;margin-top:2rem;padding-top:1.1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & modal & top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#17203a;color:#fff;padding:.7em 1.3em;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(20,28,51,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:130}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .close{float:right;background:#f2f5fe;border:0;border-radius:10px;width:34px;height:34px;font-size:1.1rem;cursor:pointer;color:var(--muted)}
+.totop{position:fixed;right:20px;bottom:88px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(47,95,224,.4);opacity:0;pointer-events:none;transition:.3s;z-index:110}
+.totop.show{opacity:1;pointer-events:auto}
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(23,32,58,.1);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7em .9em}
+  .g3,.g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  .post{grid-template-columns:1fr}
+  .quote-band{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span>攻</span>攻很强大很逆天</a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#overview">专题概览</a></li>
+      <li><a href="#tiers">强度梯队</a></li>
+      <li><a href="#builds">阵容搭配</a></li>
+      <li><a href="#guides">打法解析</a></li>
+      <li><a href="#news">最新动态</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>攻很强大很逆天：把强力输出的每一分战力都榨出来</h1>
+      <p class="lead">“攻很强大很逆天”不是一句口号，而是一套可以直接落地的养成思路。当一件事物既具备爆发力、又有持续压制能力时，它才会被玩家真正称作逆天。本站围绕输出压制的底层逻辑，拆解阵容、装备、节奏与心态，帮你在有限资源下做出最有效的取舍。</p>
+      <div class="badges">
+        <span class="badge">强度梯队参考</span>
+        <span class="badge">阵容搭配方案</span>
+        <span class="badge">连招节奏拆解</span>
+        <span class="badge">资源分配建议</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#tiers">查看强度梯队</a>
+        <a class="btn btn-ghost" href="#builds">获取阵容思路</a>
+      </div>
+    </div>
+    <figure class="hero-card" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="攻很强大很逆天专题：玩家正在研究强力输出角色的技能界面" loading="eager" width="900" height="675">
+      <figcaption>把输出压到极致，靠的不是堆数值，而是理解每一次出手的价值。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="overview">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Overview</p>
+      <h2>为什么“攻很强大很逆天”值得单独研究</h2>
+      <p>很多人把强力输出等同于数值领先，其实真正的差距来自“有效输出率”。同样一套属性面板，在正确的时间窗口、正确的队伍配合下，打出的效果可能相差数倍。下面四个维度构成了本专题的基本框架，也是后续所有梯队与阵容判断的依据。</p>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <h3>爆发窗口</h3>
+        <p>核心输出必须落在增益叠加的几秒内。理解技能冷却与队友起手的间隔，才能让一次爆发顶别人三次平A。</p>
+      </article>
+      <article class="card">
+        <h3>持续压制</h3>
+        <p>逆天的输出不只是一轮数字，而是让对手没有喘息空间。循环稳定、资源不断档，是持续压制的前提。</p>
+      </article>
+      <article class="card">
+        <h3>生存容错</h3>
+        <p>再强的攻击角色，倒下就等于零输出。生存位不必抢戏，但必须给出明确的安全边界与换血节奏。</p>
+      </article>
+      <article class="card">
+        <h3>资源效率</h3>
+        <p>同样的养成材料，投给谁决定了你三周后的强度上限。集中资源打造一到两个核心，比平均分配更划算。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tiers" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Tier List</p>
+      <h2>攻很强大很逆天强度梯队：谁在当前环境最吃香</h2>
+      <p>梯队排序综合了爆发上限、循环稳定性、上手门槛与环境适配四个因素。等级仅代表综合推荐度，不代表绝对强弱，具体仍需结合你现有的队友池与装备储备判断。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="rank-num top">T0</span>
+        <h3>赤焰双刃·澜</h3>
+        <p>开局即可叠满层数的爆发型主力，起手技附带短时增益，能在三秒内完成一次高质量输出。对队伍要求不高，但非常吃出手时机。</p>
+        <div><span class="tag">爆发</span><span class="tag">低门槛</span><span class="tag">通用</span></div>
+      </article>
+      <article class="card">
+        <span class="rank-num top">T0</span>
+        <h3>雷枢机核·赫尔</h3>
+        <p>中段持续压制的最优解之一，循环稳定不掉档。缺点是启动偏慢，需要前排提供足够长的安全窗口，适合有成熟生存位的队伍。</p>
+        <div><span class="tag">持续</span><span class="tag">中后期</span><span class="tag">循环</span></div>
+      </article>
+      <article class="card">
+        <span class="rank-num">T1</span>
+        <h3>碎星弓手·伊瑟</h3>
+        <p>远程点杀能力突出，对单目标伤害极高。面对多目标环境时效率会下降，建议搭配聚怪或范围控制角色使用。</p>
+        <div><span class="tag">点杀</span><span class="tag">远程</span></div>
+      </article>
+      <article class="card">
+        <span class="rank-num">T1</span>
+        <h3>霜刃刺客·维拉</h3>
+        <p>节奏型输出代表，位移多、伤害集中。操作上限高，容错低，但掌握之后能在极短时间内决定战斗走向。</p>
+        <div><span class="tag">机动</span><span class="tag">高操作</span></div>
+      </article>
+      <article class="card">
+        <span class="rank-num">T1</span>
+        <h3>铁律重斧·格罗</h3>
+        <p>兼具生存与输出的均衡选择，前期表现亮眼，能扛能打。后期在面对高频压制环境时需要队友补足增益。</p>
+        <div><span class="tag">均衡</span><span class="tag">前期强</span></div>
+      </article>
+      <article class="card">
+        <span class="rank-num">T2</span>
+        <h3>流光术士·赛恩</h3>
+        <p>依赖叠层触发的后手型角色，成长曲线偏后。资源充足时爆发可观，但成型慢，不建议作为首个重点培养目标。</p>
+        <div><span class="tag">叠层</span><span class="tag">后期</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="builds">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Team Building</p>
+      <h2>攻很强大很逆天的阵容搭配：三种思路三种节奏</h2>
+      <p>阵容的本质是让核心输出的有效时间最大化。下面三种搭配覆盖了绝大多数场景，你可以根据现有角色池做替换，但不要改变“一个核心、一个保障、一个调节”的基本结构。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <h3>一、极限爆发流</h3>
+        <p>核心思路是用两名高收益增益角色，把主力的爆发窗口压缩到最集中的三到五秒。适合速战型关卡与限时挑战，容错较低，但对装备要求明确：主堆暴击与爆发期的额外伤害。</p>
+        <p>推荐配置：澜 + 增益辅助 + 护盾前排。开场的顺序很关键，先铺增益再出手，能明显抬高整轮伤害的下限。</p>
+      </article>
+      <article class="card">
+        <h3>二、稳定压制流</h3>
+        <p>以赫尔为核心，通过高频循环把对手压在一轮又一轮的压制里。这种打法不需要华丽的数字，但胜在稳，长时间战斗下的总输出非常可观，适合首领战与持久关卡。</p>
+        <p>推荐配置：赫尔 + 治疗位 + 减伤控制位。续航是这套阵容的生命线，一旦循环被打断，伤害会断崖式下滑。</p>
+      </article>
+      <article class="card">
+        <h3>三、点杀转火流</h3>
+        <p>利用远程或位移角色快速处理关键目标，逐个击破。最强的敌人往往不是血厚的那个，而是会打断你节奏的那个，先手解决它比无脑输出更有效。</p>
+        <p>推荐配置：伊瑟或维拉 + 聚怪控制 + 补充输出。对站位与目标选择的要求更高，需要提前规划好转火路线。</p>
+      </article>
+      <article class="card">
+        <h3>通用建议</h3>
+        <p>无论选择哪条路线，资源都应集中投向核心输出。把装备精炼、技能等级与天赋点堆在一个人身上，收益远高于分散投资。副输出只需要保证在主力真空期不拖节奏即可。</p>
+        <p>另外，记得根据关卡机制调整队伍顺序，起手位放增益，收尾位放爆发，往往比换人更省材料。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guides" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Guides</p>
+      <h2>打法解析与资源分配：从会玩到打得好</h2>
+      <p>技巧层面的提升往往比数值提升来得更快。以下内容按可操作性排序，并支持关键词搜索与分类筛选，便于快速定位你需要的那一条。</p>
+    </div>
+    <div class="toolbar">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索打法关键词，例如：连招、冷却、站位" aria-label="搜索打法解析">
+        <button class="btn btn-primary" id="searchBtn" type="button" style="padding:.7em 1.2em">搜索</button>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="combo">连招节奏</button>
+        <button class="chip" data-cat="equip">装备选择</button>
+        <button class="chip" data-cat="team">阵容协同</button>
+        <button class="chip" data-cat="mind">心态与取舍</button>
+      </div>
+    </div>
+
+    <div id="postList">
+      <article class="post" data-cat="combo">
+        <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=600&q=70" alt="攻很强大很逆天连招节奏演示：玩家在技能冷却间隙调整出手顺序" loading="lazy" width="600" height="412">
+        <div>
+          <h3>连招节奏：把三次出手压缩成一次有效爆发</h3>
+          <div class="meta"><span>连招节奏</span><span>2026-11-28</span><span>阅读约 4 分钟</span></div>
+          <p>真正逆天的输出不是手速，而是顺序。先手触发增益、中段叠加层数、尾段集中释放，三步之间的间隔决定了整轮伤害的上限。刻意练习把每个间隔压到最低，你会发现同样的面板能打出完全不同的结果。</p>
+          <div class="actions">
+            <button class="act like" type="button">赞 <b class="num">128</b></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-cat="equip">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=70" alt="攻很强大很逆天装备选择参考：玩家对比不同装备的属性面板" loading="lazy" width="600" height="412">
+        <div>
+          <h3>装备选择：优先级排序比堆满属性更重要</h3>
+          <div class="meta"><span>装备选择</span><span>2026-11-22</span><span>阅读约 5 分钟</span></div>
+          <p>面对有限的材料，正确的顺序是：先补关键触发属性，再补基础伤害，最后才考虑生存。很多人反着来，结果输出不够也扛不住。记住，装备是为了放大你的打法，而不是替代打法。</p>
+          <div class="actions">
+            <button class="act like" type="button">赞 <b class="num">96</b></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-cat="team">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=70" alt="攻很强大很逆天阵容协同示意：三名角色在战斗中配合输出" loading="lazy" width="600" height="412">
+        <div>
+          <h3>阵容协同：让辅助的收益最大化</h3>
+          <div class="meta"><span>阵容协同</span><span>2026-11-15</span><span>阅读约 4 分钟</span></div>
+          <p>辅助的价值不在于他能给多少，而在于这些增益能不能覆盖到你的爆发窗口。规划好队伍顺序与技能释放时间，哪怕是同一位辅助，收益也可能翻倍。</p>
+          <div class="actions">
+            <button class="act like" type="button">赞 <b class="num">74</b></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post" data-cat="mind">
+        <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=600&q=70" alt="攻很强大很逆天心态与取舍：玩家在战斗中判断是否继续进攻" loading="lazy" width="600" height="412">
+        <div>
+          <h3>心态与取舍：什么时候该收，什么时候该压</h3>
+          <div class="meta"><span>心态与取舍</span><span>2026-11-08</span><span>阅读约 3 分钟</span></div>
+          <p>贪输出是新手最常见的失误。当安全窗口已经关闭，继续压伤害只会带来反噬。真正的强力玩家懂得在正确节点收手，把下一次爆发留给更值钱的时机。</p>
+          <div class="actions">
+            <button class="act like" type="button">赞 <b class="num">152</b></button>
+            <button class="act save" type="button">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty-tip" id="emptyTip">没有找到匹配的内容，试试更换关键词或切换分类。</div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">News</p>
+      <h2>最新动态：环境变化与强度调整观察</h2>
+      <p>版本环境的微调，往往会带来梯队的小幅波动。这里记录近期值得关注的几条变化，帮助你及时调整培养方向，避免把资源投在已经回落的思路上。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <h3>11月末：持续型输出依旧稳健</h3>
+        <p>随着关卡首领机制更偏长线，稳定循环的阵容重新占据上风。爆发流依然强势，但对时机把握的要求更高。</p>
+      </article>
+      <article class="card">
+        <h3>装备词条取向趋于集中</h3>
+        <p>近期主流思路更偏向单点极限，一把主输出装备解决大部分问题的做法被更多玩家接受，分散投资则逐渐退出主流。</p>
+      </article>
+      <article class="card">
+        <h3>辅助选择更看重覆盖率</h3>
+        <p>相比单纯的数值增益，能覆盖核心爆发窗口的技能更受青睐。选择辅助时，先看时间轴，再看面板。</p>
+      </article>
+    </div>
+    <div class="stats" style="margin-top:1.6rem">
+      <div class="stat"><b>6</b><span>核心角色解析</span></div>
+      <div class="stat"><b>3</b><span>可选阵容思路</span></div>
+      <div class="stat"><b>4</b><span>深度打法专题</span></div>
+      <div class="stat"><b>1200+</b><span>玩家实测反馈</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>常见问答：关于攻很强大很逆天的高频疑问</h2>
+      <p>整理了玩家最常问的几类问题，覆盖培养顺序、阵容替换与节奏判断，点击即可展开查看。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">新手应该先培养哪个输出角色？</button>
+        <div class="faq-a"><p>优先选择上手门槛低、起手即可形成爆发的角色。前期的核心目标是尽快建立可循环的输出节奏，而不是追求极限上限。等基础装备成型后，再考虑培养高操作要求的角色。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">只有一名强力输出，还能组出好阵容吗？</button>
+        <div class="faq-a"><p>完全可以。核心输出一个人就够了，其余位置围绕保护与增益来配置。把资源集中给一个人，往往比平均培养三名角色更快突破瓶颈。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">为什么面板很高，实战伤害却上不去？</button>
+        <div class="faq-a"><p>问题多半出在有效输出率上。增益没有覆盖到出手时机、站位让技能打空、或者节奏被对手打断，都会让面板数值无法转化为真实伤害。建议回看战斗记录，逐帧确认技能命中情况。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">爆发流和压制流应该怎么选？</button>
+        <div class="faq-a"><p>看关卡长度。短时间终结的战斗选爆发流，长线消耗选压制流。如果你的操作习惯偏稳，压制流的实际表现通常比爆发流更稳定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">装备材料不够时，先升哪一件？</button>
+        <div class="faq-a"><p>先升能稳定触发主要输出的那件，再补基础伤害，最后考虑生存。触发类属性的边际收益通常最高，特别是在循环尚未成型的时候。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="quote-band">
+      <div>
+        <h2>把“攻很强大很逆天”变成你的日常判断力</h2>
+        <p>强度会随环境变化，但判断强度的方法不会。理解爆发窗口、循环稳定与资源效率这三件事，任何新版本、新角色出现时，你都能快速找到自己的答案。</p>
+      </div>
+      <a class="btn btn-primary" href="#tiers">回到强度梯队</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>攻很强大很逆天</h4>
+        <p style="color:#aeb8d4;font-size:.92rem">专注强力输出的阵容搭配、强度梯队与打法解析，帮助玩家在有限资源下做出最有效的选择。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#overview">专题概览</a></li>
+          <li><a href="#tiers">强度梯队</a></li>
+          <li><a href="#builds">阵容搭配</a></li>
+          <li><a href="#guides">打法解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#news">最新动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 攻很强大很逆天 · 保留所有权利</span>
+      <span>内容仅供学习交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast">已复制链接</div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">链接已准备好</h3>
+    <p id="modalBody">你可以把当前专题链接分享给队友。</p>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="modalCopy" type="button">复制链接</button>
+      <button class="btn" id="modalCancel" type="button" style="background:#f2f5fe;color:var(--muted)">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "攻很强大很逆天",
+  "url": "https://example.com/",
+  "description": "攻很强大很逆天专题站，解析强力输出角色的阵容搭配、装备思路与实战打法。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "攻很强大很逆天",
+    "url": "https://example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ navLinks.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.getElementById('chips');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var text = p.textContent.toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okKw = (!kw || text.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      p.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    currentCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  function copyText(text, done){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+    } else { fallback(text, done); }
+  }
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    done();
+  }
+
+  document.getElementById('postList').addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var numEl = like.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        like.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        save.classList.add('saved');
+        save.textContent = '已收藏';
+        showToast('已加入收藏');
+      }
+      return;
+    }
+    var copy = e.target.closest('.copy');
+    if(copy){
+      var title = copy.closest('.post').querySelector('h3').textContent;
+      copyText(location.href.split('#')[0] + ' · ' + title, function(){
+        showToast('链接已复制，快去分享吧');
+      });
+    }
+  });
+
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var wasOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(i){ i.classList.remove('open'); });
+    if(!wasOpen) item.classList.add('open');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('modalClose').addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  document.getElementById('modalCancel').addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('show'); });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyText(location.href, function(){ showToast('链接已复制'); modalMask.classList.remove('show'); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modalMask.classList.remove('show'); });
+
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+})();
+</script>
+</body>
+</html>
